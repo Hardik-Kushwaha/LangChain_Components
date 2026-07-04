@@ -1,0 +1,4 @@
+from langchain_google_genai import ChatGoogleGenerativeAI,GoogleGenerativeAIEmbeddings
+from langchain_community.retrievers import WebResearchRetriever 
+
+docs = WebResearchRetriever()
